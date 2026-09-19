@@ -1,0 +1,26 @@
+{
+  "name": "underwater_village_paths",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabulousstructures:underwater_village/paths/underwater_village_path_1",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "override_liquid_settings": "apply_waterlogging"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabulousstructures:underwater_village/paths/underwater_village_path_2",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "override_liquid_settings": "apply_waterlogging"
+      }
+    }
+  ]
+}

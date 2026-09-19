@@ -1,0 +1,36 @@
+{
+  "name": "underwater_village_houses",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabulousstructures:underwater_village/houses/underwater_village_house_1",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "override_liquid_settings": "apply_waterlogging"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabulousstructures:underwater_village/houses/underwater_village_house_2",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "override_liquid_settings": "apply_waterlogging"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabulousstructures:underwater_village/houses/underwater_village_house_3",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "override_liquid_settings": "apply_waterlogging"
+      }
+    }
+  ]
+}

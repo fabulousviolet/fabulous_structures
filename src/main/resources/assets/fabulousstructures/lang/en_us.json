@@ -1,0 +1,13 @@
+{
+  "itemGroup.fabulousstructures": "Example Mod Tab",
+  "block.fabulousstructures.example_block": "Example Block",
+  "item.fabulousstructures.example_item": "Example Item",
+
+  "fabulousstructures.configuration.title": "Fabulous Structures Configs",
+  "fabulousstructures.configuration.section.fabulousstructures.common.toml": "Fabulous Structures Configs",
+  "fabulousstructures.configuration.section.fabulousstructures.common.toml.title": "Fabulous Structures Configs",
+  "fabulousstructures.configuration.items": "Item List",
+  "fabulousstructures.configuration.logDirtBlock": "Log Dirt Block",
+  "fabulousstructures.configuration.magicNumberIntroduction": "Magic Number Text",
+  "fabulousstructures.configuration.magicNumber": "Magic Number"
+}

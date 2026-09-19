@@ -1,0 +1,16 @@
+{
+  "name": "underwater_village_start",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "fabulousstructures:underwater_village/misc/underwater_village_anchor",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "override_liquid_settings": "apply_waterlogging"
+      }
+    }
+  ]
+}
