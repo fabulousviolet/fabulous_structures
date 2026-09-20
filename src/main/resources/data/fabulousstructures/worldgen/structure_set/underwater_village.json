@@ -3,11 +3,7 @@
     "type": "minecraft:random_spread",
     "salt": 18918735,
     "separation": 6,
-    "spacing": 15,
-    "exclusion_zone": {
-      "other_set": "minecraft:ocean_monument",
-      "chunk_count": 2
-    }
+    "spacing": 15
   },
   "structures": [
     {
