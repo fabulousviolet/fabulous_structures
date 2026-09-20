@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "fabulousstructures:savanna_temple",
+  "size": 1,
+  "max_distance_from_center": 30,
+  "start_height": {
+    "type": "minecraft:constant",
+    "value": {
+      "absolute": -1
+    }
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "use_expansion_hack": false,
+  "terrain_adaptation": "beard_thin",
+  "biomes": "#fabulousstructures:has_structure_savanna_temple",
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}
