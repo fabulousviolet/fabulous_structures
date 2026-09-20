@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "fabulousstructures:piglin_outpost",
+  "size": 1,
+  "max_distance_from_center": 50,
+  "start_height": {
+    "type": "minecraft:constant",
+    "value": {
+      "absolute": -1
+    }
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "use_expansion_hack": false,
+  "terrain_adaptation": "beard_box",
+  "biomes": "#minecraft:has_structure/ruined_portal_standard",
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

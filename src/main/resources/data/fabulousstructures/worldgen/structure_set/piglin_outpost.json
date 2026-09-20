@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 94684237,
+    "separation": 8,
+    "spacing": 25
+  },
+  "structures": [
+    {
+      "structure": "fabulousstructures:piglin_outpost",
+      "weight": 1
+    }
+  ]
+}
