@@ -1,12 +1,12 @@
 {
   "type": "minecraft:jigsaw",
   "start_pool": "fabulousstructures:mining_rift_start",
-  "size": 4,
-  "max_distance_from_center": 120,
+  "size": 10,
+  "max_distance_from_center": 110,
   "start_height": {
     "type": "minecraft:constant",
     "value": {
-      "absolute": -37
+      "absolute": -10
     }
   },
   "project_start_to_heightmap": "WORLD_SURFACE_WG",

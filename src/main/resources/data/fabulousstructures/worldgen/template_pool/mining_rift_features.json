@@ -21,7 +21,7 @@
       }
     },
     {
-      "weight": 2,
+      "weight": 3,
       "element": {
         "element_type": "minecraft:empty_pool_element"
       }

@@ -1,4 +1,4 @@
-package com.violet.fabulousstructures;
+package com.violet.fabulousstructures.core;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
