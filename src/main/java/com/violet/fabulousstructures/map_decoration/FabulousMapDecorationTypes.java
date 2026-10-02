@@ -23,7 +23,7 @@ public class FabulousMapDecorationTypes {
             String name, String assetName, boolean showOnItemFrame, int mapColor, boolean trackCount, boolean explorationMapElement
     ) {
         return MAP_DECORATION_TYPES.register(name, () -> new MapDecorationType(
-                Identifier.fromNamespaceAndPath(FabulousAdventures.MODID, assetName),
+                Identifier.fromNamespaceAndPath(FabulousStructures.MODID, assetName),
                 showOnItemFrame, mapColor, explorationMapElement, trackCount
         ));
     }
