@@ -3,7 +3,7 @@ package com.violet.fabulousstructures.mixin;
 import com.llamalad7.mixinextras.sugar.Local;
 import com.violet.fabulousstructures.core.FabulousStructures;
 import net.minecraft.core.Holder;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement;
 import net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool;
 import org.spongepowered.asm.mixin.Mixin;
@@ -24,17 +24,17 @@ public class JigsawPlacementMixin {
             int original,
             @Local(argsOnly = true) Holder<StructureTemplatePool> startPool
     ) {
-        Identifier poolId = startPool.unwrapKey()
-                .map(key -> key.identifier())
+        ResourceLocation poolId = startPool.unwrapKey()
+                .map(key -> key.location())
                 .orElse(null);
 
-        if (Identifier.fromNamespaceAndPath(FabulousStructures.MODID, "oasis_start").equals(poolId)) {
+        if (ResourceLocation.fromNamespaceAndPath(FabulousStructures.MODID, "oasis_start").equals(poolId)) {
             return original + 3;
         }
-        if (Identifier.fromNamespaceAndPath(FabulousStructures.MODID, "mining_rift_start").equals(poolId)) {
+        if (ResourceLocation.fromNamespaceAndPath(FabulousStructures.MODID, "mining_rift_start").equals(poolId)) {
                     return original + 38;
                 }
-        if (Identifier.fromNamespaceAndPath(FabulousStructures.MODID, "mining_rift_ends").equals(poolId)) {
+        if (ResourceLocation.fromNamespaceAndPath(FabulousStructures.MODID, "mining_rift_ends").equals(poolId)) {
                     return original + 38;
                 }
 

@@ -7,7 +7,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.LootTableSubProvider;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.StructureTags;
 import net.minecraft.world.item.Items;
@@ -31,7 +31,7 @@ public record FabulousChestLoot(HolderLookup.Provider registries) implements Loo
         HolderLookup.RegistryLookup<Enchantment> enchantments = this.registries.lookupOrThrow(Registries.ENCHANTMENT);
 
         output.accept(
-                ResourceKey.create(Registries.LOOT_TABLE, Identifier.fromNamespaceAndPath(FabulousStructures.MODID, "chests/mining_rift_regular")),
+                ResourceKey.create(Registries.LOOT_TABLE, ResourceLocation.fromNamespaceAndPath(FabulousStructures.MODID, "chests/mining_rift_regular")),
                 LootTable.lootTable()
                         .withPool(
                                 LootPool.lootPool()
@@ -60,7 +60,7 @@ public record FabulousChestLoot(HolderLookup.Provider registries) implements Loo
                         )
         );
         output.accept(
-                ResourceKey.create(Registries.LOOT_TABLE, Identifier.fromNamespaceAndPath(FabulousStructures.MODID, "chests/mining_rift_lodge")),
+                ResourceKey.create(Registries.LOOT_TABLE, ResourceLocation.fromNamespaceAndPath(FabulousStructures.MODID, "chests/mining_rift_lodge")),
                 LootTable.lootTable()
                         .withPool(
                                 LootPool.lootPool()
@@ -130,7 +130,7 @@ public record FabulousChestLoot(HolderLookup.Provider registries) implements Loo
                         )
         );
         output.accept(
-                ResourceKey.create(Registries.LOOT_TABLE, Identifier.fromNamespaceAndPath(FabulousStructures.MODID, "chests/mining_rift_shaft")),
+                ResourceKey.create(Registries.LOOT_TABLE, ResourceLocation.fromNamespaceAndPath(FabulousStructures.MODID, "chests/mining_rift_shaft")),
                 LootTable.lootTable()
                         .withPool(
                                 LootPool.lootPool()

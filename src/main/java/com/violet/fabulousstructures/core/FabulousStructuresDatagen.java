@@ -16,7 +16,7 @@ import java.util.List;
 @EventBusSubscriber(modid = FabulousStructures.MODID)
 public class FabulousStructuresDatagen {
     @SubscribeEvent
-    public static void gatherClientData(GatherDataEvent.Client event) {
+    public static void gatherClientData(GatherDataEvent event) {
         DataGenerator generator = event.getGenerator();
         PackOutput packOutput = generator.getPackOutput();
         var lookupProvider = event.getLookupProvider();
