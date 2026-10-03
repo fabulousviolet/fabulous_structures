@@ -2,6 +2,8 @@ package com.violet.fabulousstructures.core;
 
 import com.violet.fabulous_adventures.datagen.FabulousBlockLoottableProvider;
 import com.violet.fabulousstructures.datagen.FabulousChestLoot;
+import net.minecraft.core.RegistrySetBuilder;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.LootTableProvider;
@@ -17,11 +19,9 @@ import java.util.List;
 public class FabulousStructuresDatagen {
     @SubscribeEvent
     public static void gatherClientData(GatherDataEvent.Client event) {
-        DataGenerator generator = event.getGenerator();
-        PackOutput packOutput = generator.getPackOutput();
-        var lookupProvider = event.getLookupProvider();
-        generator.addProvider(true, new LootTableProvider(packOutput, Collections.emptySet(),
-                List.of(new LootTableProvider.SubProviderEntry(FabulousChestLoot::new,
-                        LootContextParamSets.CHEST)),lookupProvider));
+        event.createReloadableRegistryObjects(
+                new RegistrySetBuilder()
+                        .add(Registries.LOOT_TABLE,FabulousChestLoot.create())
+        );
     }
 }
