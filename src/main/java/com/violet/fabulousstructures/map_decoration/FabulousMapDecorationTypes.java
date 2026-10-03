@@ -13,7 +13,7 @@ public class FabulousMapDecorationTypes {
     public static final DeferredRegister<MapDecorationType> MAP_DECORATION_TYPES =
             DeferredRegister.create(Registries.MAP_DECORATION_TYPE, FabulousStructures.MODID);
 
-    public static final DeferredHolder<MapDecorationType, MapDecorationType> MINESHAFT = register("mineshaft", "mineshaft", true, -1,true, true);
+    public static final DeferredHolder<MapDecorationType, MapDecorationType> MINESHAFT = register("mineshaft", "mineshaft", true,true);
 
     protected static DeferredHolder<MapDecorationType, MapDecorationType> register(String name, String assetName, boolean showOnItemFrame, boolean trackCount) {
         return register(name, assetName, showOnItemFrame, -1, trackCount, false);
