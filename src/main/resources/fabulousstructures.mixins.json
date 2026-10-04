@@ -1,7 +1,7 @@
 {
   "required": true,
   "package": "com.violet.fabulousstructures.mixin",
-  "compatibilityLevel": "JAVA_25",
+  "compatibilityLevel": "JAVA_21",
   "mixins": [
     "JigsawOverlapMixin",
     "JigsawPlacementMixin"
