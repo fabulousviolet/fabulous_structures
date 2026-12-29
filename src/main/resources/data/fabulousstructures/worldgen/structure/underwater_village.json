@@ -13,7 +13,7 @@
   "use_expansion_hack": false,
   "terrain_adaptation": "beard_thin",
   "biomes": "#fabulousstructures:has_structure_underwater_village",
-  "step": "surface_structures",
+  "step": "lakes",
   "spawn_overrides": {},
   "liquid_settings": "apply_waterlogging"
 }
