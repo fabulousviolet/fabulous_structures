@@ -1,6 +1,14 @@
 package com.violet.fabulousstructures.core;
 
+import com.violet.fabulous_adventures.CreativeModeTabs.FabulousCreativeModeTabs;
+import com.violet.fabulous_adventures.core.FabulousAdventures;
+import com.violet.fabulousstructures.block.FabulousBlocks;
+import com.violet.fabulousstructures.item.FabulousItems;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 import net.neoforged.fml.config.ModConfig;
+import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -22,25 +30,30 @@ public class FabulousStructures {
     public static final Logger LOGGER = LogUtils.getLogger();
 
 
-    // Creates a creative tab with the id "fabulousstructures:example_tab" for the example item, that is placed after the combat tab
-
     // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public FabulousStructures(IEventBus modEventBus, ModContainer modContainer) {
-        // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
-
-        // Register ourselves for server and other game events we are interested in.
-        // Note that this is necessary if and only if we want *this* class (FabulousStructures) to respond directly to events.
-        // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
+        FabulousBlocks.register(modEventBus);
+        FabulousItems.register(modEventBus);
         NeoForge.EVENT_BUS.register(this);
-        modContainer.registerConfig(ModConfig.Type.SYNCED, Config.SPEC);
-
+        modEventBus.addListener(this::addCreative);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
 
+    }
+    private void addCreative(BuildCreativeModeTabContentsEvent event) {
+        if(event.getTabKey().equals(ResourceKey.create(
+                Registries.CREATIVE_MODE_TAB,
+                Identifier.fromNamespaceAndPath(
+                        FabulousAdventures.MODID,
+                        "fabulous_adventures_tab"
+                )
+        ))){
+            event.accept(FabulousBlocks.VOIDSTONE);
+        }
     }
     // You can use SubscribeEvent and let the Event Bus discover methods to call
     @SubscribeEvent
