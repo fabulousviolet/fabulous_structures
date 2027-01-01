@@ -1,3 +1,22 @@
 {
-  "block.fabulousstructures.voidstone": "Voidstone"
+  "block.fabulousstructures.voidstone": "Voidstone",
+  "block.fabulousstructures.voidstone_stairs": "Voidstone Stairs",
+  "block.fabulousstructures.voidstone_slab": "Voidstone Slab",
+  "block.fabulousstructures.voidstone_wall": "Voidstone Wall",
+  "block.fabulousstructures.polished_voidstone": "Polished Voidstone",
+  "block.fabulousstructures.polished_voidstone_stairs": "Polished Voidstone Stairs",
+  "block.fabulousstructures.polished_voidstone_slab": "Polished Voidstone Slab",
+  "block.fabulousstructures.polished_voidstone_wall": "Polished Voidstone Wall",
+  "block.fabulousstructures.voidstone_bricks": "Voidstone Bricks",
+  "block.fabulousstructures.voidstone_brick_stairs": "Voidstone Brick Stairs",
+  "block.fabulousstructures.voidstone_brick_slab": "Voidstone Brick Slab",
+  "block.fabulousstructures.voidstone_brick_wall": "Voidstone Brick Wall",
+  "block.fabulousstructures.chiseled_voidstone": "Chiseled Voidstone",
+  "block.fabulousstructures.resonating_voidstone": "Resonating Voidstone",
+  "item.fabulousstructures.laticite_chunk": "Laticite Chunk",
+  "item.fabulousstructures.laticite_dust": "Laticite Dust",
+  "item.fabulousstructures.laticite_ingot": "Laticite Ingot",
+  "item.fabulousstructures.activated_wind_charge": "Activated Wind Charge",
+  "entity.fabulousstructures.activated_wind_charge": "Activated Wind Charge",
+  "item.fabulousstructures.reinforced_elytra": "Reinforced Elytra"
 }
